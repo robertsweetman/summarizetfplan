@@ -21,7 +21,6 @@ fn main() {
     let plan_output = parse_plan(&args.path).expect("Failed to parse plan file");
     let hello = plan_output["Hello"].as_str().unwrap_or("");
     
-
     println!("{}", args.path);
     println!("{}", plan_output);
     println!("{}", hello);
